@@ -58,7 +58,7 @@ class HomeUi extends StatelessWidget {
             // ปุ่ม ElevatedButton ที่มีพื้นหลังสีดำ มีข้อความว่า Login
             ElevatedButton(
               onPressed: () {
-                Navigator.push(
+                Navigator.pushReplacement(
                   context,
                   MaterialPageRoute(
                     builder: (context) => LoginUi(),
